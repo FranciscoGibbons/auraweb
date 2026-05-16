@@ -1,0 +1,96 @@
+@import "tailwindcss";
+
+@theme {
+  /* Aura brand palette */
+  --color-ink-50: #f7f7f7;
+  --color-ink-100: #e6e6e6;
+  --color-ink-200: #bfbfbf;
+  --color-ink-300: #8c8c8c;
+  --color-ink-400: #595959;
+  --color-ink-500: #3d3d3d;
+  --color-ink-600: #262626;
+  --color-ink-700: #1a1a1a;
+  --color-ink-800: #111111;
+  --color-ink-900: #0a0a0a;
+
+  --color-lime-aura: #c8ff4d;
+  --color-lime-aura-dim: #98c93a;
+  --color-lime-aura-glow: #e6ff8f;
+
+  --color-amber-warm: #f5b94a;
+  --color-rose-soft: #f08b8b;
+
+  /* Semantic */
+  --color-background: var(--color-ink-900);
+  --color-foreground: var(--color-ink-50);
+  --color-muted: var(--color-ink-700);
+  --color-muted-foreground: var(--color-ink-300);
+  --color-border: #1f1f1f;
+  --color-input: #1a1a1a;
+  --color-ring: var(--color-lime-aura);
+  --color-accent: var(--color-lime-aura);
+  --color-accent-foreground: var(--color-ink-900);
+  --color-destructive: #ef4444;
+
+  /* Typography */
+  --font-sans: "Geist", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: "Geist Mono", ui-monospace, "SFMono-Regular", monospace;
+
+  /* Radii */
+  --radius-sm: 0.25rem;
+  --radius: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-xl: 1rem;
+}
+
+@layer base {
+  *,
+  *::before,
+  *::after {
+    border-color: var(--color-border);
+  }
+
+  html {
+    color-scheme: dark;
+  }
+
+  html,
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  /* Selection */
+  ::selection {
+    background-color: var(--color-lime-aura);
+    color: var(--color-ink-900);
+  }
+
+  /* Scrollbar */
+  *::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  *::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  *::-webkit-scrollbar-thumb {
+    background: #2a2a2a;
+    border-radius: 999px;
+  }
+  *::-webkit-scrollbar-thumb:hover {
+    background: #3a3a3a;
+  }
+}
+
+@utility glow-lime {
+  box-shadow: 0 0 0 1px rgba(200, 255, 77, 0.25),
+    0 0 24px -4px rgba(200, 255, 77, 0.45);
+}
+
+@utility text-glow-lime {
+  text-shadow: 0 0 18px rgba(200, 255, 77, 0.55);
+}

@@ -1,0 +1,37 @@
+# deps
+node_modules/
+.pnpm-store/
+
+# build outputs
+.next/
+dist/
+.turbo/
+*.tsbuildinfo
+
+# env
+.env
+.env.local
+.env.*.local
+
+# logs
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+
+# editor
+.vscode/
+.idea/
+*.swp
+
+# os
+.DS_Store
+Thumbs.db
+
+# db
+*.db
+*.db-journal
+drizzle/.cache/
+
+# misc
+.cache/
+coverage/

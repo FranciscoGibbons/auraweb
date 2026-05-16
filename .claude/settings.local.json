@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:serper.dev)",
+      "WebSearch",
+      "WebFetch(domain:www.planetnocode.com)",
+      "WebFetch(domain:scrap.io)",
+      "PowerShell(pnpm *)",
+      "PowerShell(corepack *)",
+      "PowerShell(npm install *)",
+      "PowerShell(node --env-file=\"$PWD\\\\.env.local\" --import tsx \"apps\\\\dashboard\\\\scripts\\\\test-serper.ts\" \"constructoras en rosario\")"
+    ]
+  }
+}

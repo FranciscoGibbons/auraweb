@@ -1,0 +1,26 @@
+/* Reset some app-level styles for generated sites */
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #0b0b0d;
+  --color-fg: #f7f7f5;
+  --color-fg-dim: #9a9a96;
+  --color-accent: #ffd23f;
+  --color-border-soft: #1f1f22;
+  --font-display: ui-serif, "Georgia", "Times New Roman", serif;
+  --font-body: "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html,
+  body {
+    background: var(--color-bg);
+    color: var(--color-fg);
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+  }
+  .font-display {
+    font-family: var(--font-display);
+    letter-spacing: -0.02em;
+  }
+}
